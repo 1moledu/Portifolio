@@ -37,8 +37,10 @@ header .header__right .header__image::after {
 
 header .header__right .header__image .lucas {
   border-radius: 0.5rem;
-  min-width: 25rem;
-  max-width: 100%;
+  width: 100%;
+  max-width: 30rem; /* 350px — ajuste para 30rem ou 40rem se preferir menor/maior */
+  height: auto;
+  display: block;
 }
 
 header .header__right .header__image .background {
